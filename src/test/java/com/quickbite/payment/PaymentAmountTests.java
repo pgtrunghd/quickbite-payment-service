@@ -7,7 +7,7 @@ import static org.junit.jupiter.api.Assertions.*;
 class PaymentAmountTests {
     @Test
     void acceptsPositiveAmountWithoutLosingPrecision() {
-        assertEquals(new BigDecimal("99.99"),
+        assertEquals(new BigDecimal("10.01"),
                 PaymentAmount.validate(new BigDecimal("10.01")));
     }
 

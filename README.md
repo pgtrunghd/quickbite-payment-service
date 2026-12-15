@@ -21,3 +21,8 @@ java -jar build/libs/payment-service-0.0.1-SNAPSHOT.jar
 
 - [Job isolation: mỗi job dùng runner mới](https://docs.github.com/en/actions/how-tos/write-workflows/choose-where-workflows-run/choose-the-runner-for-a-job)
 - [needs: job phụ thuộc phải thành công](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#jobsjob_idneeds)
+
+## Kiểm chứng trên GitHub Actions
+
+- [Run kiểm chứng test fail → build skipped](https://github.com/pgtrunghd/quickbite-payment-service/actions/runs/49575374430): cố tình đổi số tiền kỳ vọng từ `10.01` thành `99.99`. Job test thất bại, job build bị bỏ qua và không có artifact. Commit tiếp theo sửa lại kỳ vọng đúng.
+- Xem [Actions](https://github.com/pgtrunghd/quickbite-payment-service/actions) để mở run thành công sau khi sửa; tải `payment-service-artifact` trong phần Artifacts.
